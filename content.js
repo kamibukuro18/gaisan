@@ -742,6 +742,86 @@ window.siteContent = {
         ],
       },
     },
+    {
+      slug: "x-bookmark-search",
+      meta: "Local Web App",
+      title: "X Bookmark Search",
+      cover: "assets/projects/x-bookmark-search-demo.png",
+      thumbnailSource: "https://github.com/kamibukuro18/x-bookmark-resercher",
+      summary:
+        "自分のXブックマークを手元に保存して、キーワードや意味で検索できる個人用Webアプリ。保存した投稿を画像付きのカードで一覧できる。",
+      year: "2026.12",
+      tags: ["X", "Search", "Python", "OpenAI"],
+      cta: "Read detail",
+      details: [
+        "公式X APIでブックマークを同期し、SQLiteに保存",
+        "キーワード検索とAIによる意味検索を組み合わせられる",
+        "英語・中国語・韓国語などの投稿を日本語に翻訳",
+        "APIキーなしで試せるデモモードあり",
+      ],
+      page: {
+        eyebrow: "Project / 2026.12",
+        intro:
+          "X Bookmark Search は、自分のXブックマークをローカルに保存し、あとから探せるようにする個人用Webアプリ。保存したまま埋もれがちな投稿を、キーワードや意味で引き出せるようにしている。",
+        highlights: [
+          "ブックマークを手元のデータベースに保存し、新しい投稿から表示する",
+          "「ブラウザ操作を任せるツール」のような曖昧な言葉でも探せるAI検索",
+          "架空の投稿で動きを確かめられるデモモード（APIを呼ばない）",
+        ],
+        sections: [
+          {
+            title: "概要",
+            paragraphs: [
+              "Xのブックマークは、保存するのは簡単でも、あとから見つけ出すのが難しい。X Bookmark Search は、公式X APIで取得したブックマークを手元のSQLiteに保存し、画像付きのカードとして一覧・検索できるようにしたアプリ。",
+              "データは自分のPCの中に置かれ、データベースのファイルをコピーするだけでバックアップできる。",
+            ],
+          },
+          {
+            title: "主な機能",
+            bullets: [
+              "ブックマークをSQLiteに保存し、新しい投稿から表示",
+              "キーワード検索（SQLite FTS5）",
+              "OpenAIのEmbeddingを使った意味検索と、キーワードとの組み合わせ検索",
+              "英語・中国語・韓国語・ヘブライ語・アラビア語の投稿を日本語に翻訳",
+              "取得できるX記事のタイトル・本文や投稿画像を表示",
+              "日本語・英語の画面切り替え",
+            ],
+          },
+          {
+            title: "使い方",
+            bullets: [
+              "macOS は ./run.sh、Windows は start-windows.bat で起動する",
+              "まずはサイドバーの「デモモード」で架空の投稿を検索してみる",
+              "X APIの認証情報を .env に設定し、「Xから同期」でブックマークを取り込む",
+              "AI検索を使う場合は OpenAI APIキーを設定し、「AI検索を準備」を一度押す",
+            ],
+          },
+          {
+            title: "利用上の注意",
+            paragraphs: [
+              "同期にはブックマーク取得に対応したX APIへのアクセスとユーザー認証が必要で、認証フローの画面はアプリに含まれていない。AI検索と翻訳には OpenAI APIキーが必要。どちらのAPIも利用料が発生する場合がある。",
+              "AI検索の準備・検索・翻訳のときだけ、必要な範囲の投稿内容が OpenAI に送られる。",
+            ],
+          },
+          {
+            title: "技術とライセンス",
+            paragraphs: [
+              "Python 3.11 以降で動き、ブラウザで開くローカルWebアプリとして構成されている。",
+              "個人・商用での利用と改変は可能で、再配布には許可が必要なソース公開型のライセンス。",
+            ],
+          },
+          {
+            title: "リンク",
+            links: [
+              {
+                label: "Repository",
+                href: "https://github.com/kamibukuro18/x-bookmark-resercher",
+              },
+            ],
+          },
+        ],
+      },
+    },
   ],
 
   models3d: [
@@ -2919,6 +2999,12 @@ window.siteContent = {
   ],
 
   timeline: [
+    {
+      date: "2026.12.01",
+      title: "X Bookmark Searchを作品一覧に掲載",
+      summary: "Xのブックマークを手元に保存し、キーワードやAIによる意味検索で探せる個人用Webアプリを、アプリ・ツールの一覧と詳細ページに追加しました。",
+      href: "entry.html?type=projects&slug=x-bookmark-search",
+    },
     {
       date: "2026.11.28",
       title: "50 STORES PROJECTに高田馬場の展示を追加",

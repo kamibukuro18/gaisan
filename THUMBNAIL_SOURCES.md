@@ -11,6 +11,7 @@ Thumbnail changes in this update were limited to official pages for the matching
 | FlowSwitch detail gallery | `assets/projects/flowswitch-repo.png` | https://github.com/kamibukuro18/FlowSwitch | Official repository README image. |
 | Steam Image Exporter | `assets/projects/steam-image-exporter-gumroad.jpg` | https://kamibukuro.gumroad.com/l/steamimageexporter | Official Gumroad product image (`og:image`). |
 | Steam Image Exporter detail gallery | `assets/projects/steam-image-exporter-repo.png` | https://github.com/kamibukuro18/SteamImageExporter | Official repository README image. |
+| X Bookmark Search | `assets/projects/x-bookmark-search-demo.png` | https://github.com/kamibukuro18/x-bookmark-resercher | Official repository README screenshot (`assets/demo.png`), showing the app's demo mode with fictional posts. |
 | YORU NO NIWA | `assets/projects/yoru-no-niwa-hero-2026-10-20.png` | https://claude.ai/artifact/G6EGqVynidvfXef9btxaU5 | Existing capture of the actual concept-site screen retained. Chrome recheck on 2026-10-22 showed `Page not found – Claude`; no unrelated replacement image was used. |
 | TSUKISHIRO-AN | `assets/projects/tsukishiro-an.png` | `experiments/tsukishiro-an/index.html` | Existing capture of the actual local responsive concept site; the source page was also opened in Chrome during this audit. |
 | STAR FINCH | `assets/games/star-finch-real.png` | `games/star-finch/index.html` | Existing verified gameplay capture retained for the local web game; no external store page was used. |

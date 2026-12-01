@@ -19,6 +19,7 @@
     'curva-chair': {accent:'mint',caption:'CURVA',visual:'image'},
     'flow-switch': {accent:'mint',caption:'WORKSPACE SWITCH',visual:'image'},
     'steam-image-exporter': {accent:'blue',caption:'ONE IMAGE → MANY SIZES',visual:'image'},
+    'x-bookmark-search': {accent:'mint',caption:'X BOOKMARK SEARCH',visual:'image',source:'DEMO MODE'},
     'residual-signal-lab': {accent:'mint',caption:'RESIDUAL SIGNAL',visual:'image',source:'LOCAL SPECIMEN'},
     'yoru-no-niwa': {accent:'violet',caption:'YORU NO NIWA',visual:'image',source:'SITE CAPTURE'},
     'tsukishiro-an': {accent:'blue',caption:'TSUKISHIRO-AN',visual:'image',source:'SITE CAPTURE'},
