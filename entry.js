@@ -52,8 +52,12 @@ function renderEntry(entry) {
   const page = entry.page || {};
 
   if (heroMedia) {
-    heroMedia.hidden = !entry.cover;
-    heroMedia.innerHTML = entry.cover
+    const videoId = /^[\w-]{11}$/.test(entry.video || "") ? entry.video : "";
+    heroMedia.hidden = !entry.cover && !videoId;
+    heroMedia.classList.toggle("is-video", Boolean(videoId));
+    heroMedia.innerHTML = videoId
+      ? `<iframe src="https://www.youtube-nocookie.com/embed/${videoId}" title="${escapeHtml(entry.title)}" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>`
+      : entry.cover
       ? `<img src="${escapeHtml(entry.cover)}" alt="${escapeHtml(page.heroAlt || entry.title)}">`
       : "";
   }

@@ -19,6 +19,7 @@
     'curva-chair': {accent:'mint',caption:'CURVA',visual:'image'},
     'flow-switch': {accent:'mint',caption:'WORKSPACE SWITCH',visual:'image'},
     'steam-image-exporter': {accent:'blue',caption:'ONE IMAGE → MANY SIZES',visual:'image'},
+    'risemara-death-gamer-comic-motion': {accent:'coral',caption:'COMIC MOTION / YOUTUBE',visual:'image',source:'YOUTUBE THUMBNAIL'},
     'x-bookmark-search': {accent:'mint',caption:'X BOOKMARK SEARCH',visual:'image',source:'DEMO MODE'},
     'residual-signal-lab': {accent:'mint',caption:'RESIDUAL SIGNAL',visual:'image',source:'LOCAL SPECIMEN'},
     'yoru-no-niwa': {accent:'violet',caption:'YORU NO NIWA',visual:'image',source:'SITE CAPTURE'},
@@ -32,7 +33,7 @@
   };
   const entryHref = (item,collection=item.collection) => item.catalogHref || (item.slug ? `entry.html?type=${encodeURIComponent(collection)}&slug=${encodeURIComponent(item.slug)}` : (item.href || ''));
   function primaryAction(item) {
-    if (item.href) return {href:item.href,label:item.collection === 'models3d' ? 'BOOTHで購入' : (item.collection === 'aiGames' ? '遊ぶ' : '開く')};
+    if (item.href) return {href:item.href,label:item.collection === 'models3d' ? 'BOOTHで購入' : item.category === 'video' ? 'YouTubeで見る' : (item.collection === 'aiGames' ? '遊ぶ' : '開く')};
     const links = (item.page?.sections || []).flatMap(section => section.links || []);
     const store = links.find(link => /^https:\/\/apps\.apple\.com\//.test(link.href));
     if (store) return {href:store.href,label:'App Storeへ'};

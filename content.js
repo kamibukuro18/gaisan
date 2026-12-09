@@ -337,6 +337,51 @@ window.siteContent = {
 
   projects: [
     {
+      slug: "risemara-death-gamer-comic-motion",
+      category: "video",
+      meta: "動画制作 / Comic Motion",
+      title: "デスゲームに快楽で挑むイカれゲーマー参上!!!【リセマラ∞デスゲーマー】",
+      summary:
+        "YouTubeチャンネル「仲間 友」で公開されている、漫画のコマに動きをつけて見せるコミックモーション動画。案件として制作した動画です。",
+      year: "2026",
+      status: "YouTube公開中",
+      tags: ["動画制作", "コミックモーション", "YouTube", "案件"],
+      href: "https://www.youtube.com/watch?v=SNnzzYHkYT8",
+      video: "SNnzzYHkYT8",
+      cover: "https://i.ytimg.com/vi/SNnzzYHkYT8/hqdefault.jpg",
+      thumbnailSource: "https://www.youtube.com/watch?v=SNnzzYHkYT8",
+      cta: "YouTubeで見る",
+      page: {
+        eyebrow: "動画制作 / Comic Motion / 案件",
+        intro:
+          "「リセマラ∞デスゲーマー」のコミックモーション動画。漫画のコマやキャラクターに動きと演出を加え、YouTubeで見られる映像に仕立てた案件です。",
+        highlights: [
+          "漫画素材に動きをつけるコミックモーション形式",
+          "YouTubeチャンネル「仲間 友」で公開",
+          "案件として制作",
+        ],
+        sections: [
+          {
+            title: "概要",
+            paragraphs: [
+              "「デスゲームに快楽で挑むイカれゲーマー参上!!!【リセマラ∞デスゲーマー】」は、YouTubeチャンネル「仲間 友」で公開されているコミックモーション動画です。",
+              "ページ上部のプレイヤーから、そのまま再生できます。",
+            ],
+            links: [
+              {
+                label: "YouTubeで見る",
+                href: "https://www.youtube.com/watch?v=SNnzzYHkYT8",
+              },
+              {
+                label: "YouTubeチャンネル「仲間 友」",
+                href: "https://www.youtube.com/@%E4%BB%B2%E9%96%93%E5%8F%8B",
+              },
+            ],
+          },
+        ],
+      },
+    },
+    {
       slug: "yoru-no-niwa",
       category: "site",
       meta: "Site制作 / Concept",
@@ -2999,6 +3044,12 @@ window.siteContent = {
   ],
 
   timeline: [
+    {
+      date: "2026.12.09",
+      title: "コミックモーション動画の案件を作品一覧に掲載",
+      summary: "案件として制作したコミックモーション動画「リセマラ∞デスゲーマー」を、作品一覧の「動画」カテゴリと詳細ページに追加しました。詳細ページではYouTubeの動画をそのまま再生できます。",
+      href: "entry.html?type=projects&slug=risemara-death-gamer-comic-motion",
+    },
     {
       date: "2026.12.01",
       title: "X Bookmark Searchを作品一覧に掲載",
