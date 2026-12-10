@@ -19,6 +19,30 @@ function escapeHtml(value) {
     .replace(/'/g, "&#39;");
 }
 
+function optimizedImage(src, width, attrs) {
+  const ui = window.portfolioUI;
+  return ui && ui.optimizedImg ? ui.optimizedImg(src, width, attrs) : `<img src="${escapeHtml(src)}" ${attrs}>`;
+}
+
+function heroImage(src, alt) {
+  return optimizedImage(src, 1600, `alt="${escapeHtml(alt)}" fetchpriority="high" decoding="async"`);
+}
+
+// YouTube は再生ボタンを押すまで読み込まない（プレーヤー本体は1MB以上あるため）。
+document.addEventListener("click", (event) => {
+  const facade = event.target.closest && event.target.closest(".video-facade");
+  if (!facade) return;
+  const id = facade.dataset.video;
+  if (!/^[\w-]{11}$/.test(id || "")) return;
+  const iframe = document.createElement("iframe");
+  iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1`;
+  iframe.title = facade.getAttribute("aria-label") || "YouTube video";
+  iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+  iframe.referrerPolicy = "strict-origin-when-cross-origin";
+  iframe.allowFullscreen = true;
+  facade.replaceWith(iframe);
+});
+
 function getEntryData(type, slug) {
   const collection = content[type];
 
@@ -56,9 +80,9 @@ function renderEntry(entry) {
     heroMedia.hidden = !entry.cover && !videoId;
     heroMedia.classList.toggle("is-video", Boolean(videoId));
     heroMedia.innerHTML = videoId
-      ? `<iframe src="https://www.youtube-nocookie.com/embed/${videoId}" title="${escapeHtml(entry.title)}" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>`
+      ? `<button type="button" class="video-facade" data-video="${videoId}" aria-label="${escapeHtml(entry.title)}を再生"><img src="https://i.ytimg.com/vi/${videoId}/hqdefault.jpg" alt="" decoding="async"><span class="video-play" aria-hidden="true"></span></button>`
       : entry.cover
-      ? `<img src="${escapeHtml(entry.cover)}" alt="${escapeHtml(page.heroAlt || entry.title)}">`
+      ? heroImage(entry.cover, page.heroAlt || entry.title)
       : "";
   }
 
@@ -71,7 +95,7 @@ function renderEntry(entry) {
           .map(
             (image) => `
               <figure class="entry-gallery-item">
-                <img src="${escapeHtml(image.src)}" alt="${escapeHtml(image.alt || entry.title)}" loading="lazy">
+                ${optimizedImage(image.src, 1600, `alt="${escapeHtml(image.alt || entry.title)}" loading="lazy" decoding="async"`)}
                 ${image.caption ? `<figcaption>${escapeHtml(image.caption)}</figcaption>` : ""}
               </figure>
             `

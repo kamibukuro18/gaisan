@@ -63,6 +63,14 @@ GitHub Pages でそのまま公開できる、個人ホームページ用の静�
 
 今後、アイデアやリンクを投げてもらえれば、この構成に合わせてこちらで整えて追加できます。
 
+## 画像の軽量化（表示速度）
+
+トップの作品カードと詳細ページは、元画像ではなく `assets/opt/720/`（カード用）と `assets/opt/1600/`（詳細ページ用）の WebP を読み込みます。無い場合は自動で元画像に戻ります。`content.js` に新しい画像（png / jpg）を足したら、次を実行して `assets/opt/` もコミットしてください。
+
+```bash
+python scripts/build-optimized-images.py
+```
+
 ## 3Dモデルカタログの保守
 
 - `models.html` / `models.css` / `models.js`: 1ページの全件一覧、検索、カテゴリ絞り込み。
