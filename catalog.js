@@ -31,6 +31,13 @@
     'lantern-court': {accent:'blue',caption:'LANTERN COURT',visual:'image'},
     'pyramid': {accent:'coral',caption:'PYRAMID',visual:'image'}
   };
+  // assets/opt/<幅>/ に scripts/build-optimized-images.py が作る軽量 WebP を優先し、無ければ元画像に戻る。
+  const optimizedSrc = (src,width) => /^assets\/(?!opt\/).+\.(png|jpe?g)$/i.test(src || '') ? `assets/opt/${width}/${src.slice(7).replace(/\.[^.]+$/,'')}.webp` : src;
+  const optimizedImg = (src,width,attrs='') => {
+    const opt = optimizedSrc(src,width);
+    const fallback = opt !== src ? ` data-fallback="${esc(src)}" onerror="this.onerror=null;this.src=this.dataset.fallback"` : '';
+    return `<img src="${esc(opt)}"${fallback} ${attrs}>`;
+  };
   const entryHref = (item,collection=item.collection) => item.catalogHref || (item.slug ? `entry.html?type=${encodeURIComponent(collection)}&slug=${encodeURIComponent(item.slug)}` : (item.href || ''));
   function primaryAction(item) {
     if (item.href) return {href:item.href,label:item.collection === 'models3d' ? 'BOOTHで購入' : item.category === 'video' ? 'YouTubeで見る' : (item.collection === 'aiGames' ? '遊ぶ' : '開く')};
@@ -45,7 +52,7 @@
     const style = styles[item.slug] || {accent:'blue',caption:item.title,visual:'export'};
     if (style.visual === 'image' && item.cover) {
       const source = style.source || 'BOOTH / 3D MODEL';
-      return `<span class="visual-image-wrap"><img class="visual-image" src="${esc(item.cover)}" alt="" loading="lazy"><span class="visual-image-shade"></span></span><span class="visual-label">${esc(style.caption)}</span><span class="visual-source">${esc(source)}</span>`;
+      return `<span class="visual-image-wrap">${optimizedImg(item.cover,720,'class="visual-image" alt="" loading="lazy" decoding="async"')}<span class="visual-image-shade"></span></span><span class="visual-label">${esc(style.caption)}</span><span class="visual-source">${esc(source)}</span>`;
     }
     let art;
     if (style.visual === 'crab') {
@@ -59,5 +66,5 @@
     }
     return `<span class="visual-art">${art}</span><span class="visual-label">${esc(style.caption)}</span><span class="visual-source">コンセプトイラスト</span>`;
   }
-  window.portfolioUI = {content,esc,works,styles,entryHref,primaryAction,illustration};
+  window.portfolioUI = {content,esc,works,styles,entryHref,primaryAction,illustration,optimizedSrc,optimizedImg};
 })();

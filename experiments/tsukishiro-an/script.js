@@ -43,7 +43,7 @@
       size: '67㎡',
       capacity: '2〜4名',
       view: '苔庭',
-      image: '../../assets/ryokan/tsukishiro-an-room.png',
+      image: '../../assets/ryokan/tsukishiro-an-room.webp',
       alt: '苔庭に面した月白庵の客室'
     },
     tsuki: {
@@ -53,7 +53,7 @@
       size: '82㎡',
       capacity: '2名',
       view: '山あい',
-      image: '../../assets/ryokan/tsukishiro-an-onsen.png',
+      image: '../../assets/ryokan/tsukishiro-an-onsen.webp',
       alt: '山あいの景色を望む月白庵の湯'
     },
     ai: {
@@ -63,7 +63,7 @@
       size: '74㎡',
       capacity: '2〜3名',
       view: '杉林',
-      image: '../../assets/ryokan/tsukishiro-an-ritual.png',
+      image: '../../assets/ryokan/tsukishiro-an-ritual.webp',
       alt: '雨上がりの庭に面した月白庵の滞在風景'
     }
   };
