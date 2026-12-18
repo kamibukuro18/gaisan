@@ -71,6 +71,13 @@ GitHub Pages でそのまま公開できる、個人ホームページ用の静�
 python scripts/build-optimized-images.py
 ```
 
+## プロフィールページ（profile.html）
+
+プロフィールだけは白背景の独立デザインです（`profile.css`、サイト共通の `styles.css` は読み込みません）。中身はすべて `profile-data.js` にあり、`profile.js` が組み立てます。
+
+- 実績を足すときは `profile-data.js` の該当配列（`talks` 登壇、`slides` 発表資料、`works` 開発実績、`career` 経歴、`stats` 数字、`art` アートなど）に1件追加するだけです。書き方はファイル冒頭のコメントにあります。
+- 画像は `assets/profile/` に置きます（GAIBAKO公式サイトのキービジュアルなど）。作品画像は `assets/opt/720/` の WebP を指定します。
+
 ## 3Dモデルカタログの保守
 
 - `models.html` / `models.css` / `models.js`: 1ページの全件一覧、検索、カテゴリ絞り込み。
