@@ -3,28 +3,56 @@
   実績を増やすときは、該当する配列に { ... } を1件足すだけで表示されます。
   画面の並び順は配列の順番どおりです（新しいものを上に書くと上に出ます）。
 
+  - services: お願いできること { title, text, proof }
+  - strengths: 選ばれる理由    { title, text }
   - stats   : 冒頭の数字      { value, unit, label }
-  - now     : いまやっていること { label, title, text, image?, link? }
   - career  : 経歴            { when, title, text }
-  - talks   : 主な登壇・セミナー { date, tag, title, note?, links: [{ label, href }] }
-  - slides  : LT・発表資料     { date, topic, tag, title, href }   topic は dev / game / media / life のどれか
-  - works   : 開発実績         { date, title, text, tech, image?, href? }
+  - talks   : 主な登壇・セミナー { date, title, note? }   （tag と links は書いても画面には出ません）
+  - slides  : LT・発表資料     { date, title }   （topic / tag / href は書いても画面には出ません）
+  - works   : 開発実績         { date, title, text, tech, image? }
   - art     : アート           { title, text, image }
-  - skills  : できること       "文字列"
   - media   : メディア掲載     "文字列"
   - links   : 外部リンク       { label, href }
 */
 window.profileData = {
   name: "GAI",
-  role: "ゲーム制作 / AI講師・AI活用支援 / 細密画 / 小説",
+  headline: "つくれて、教えられる。\nゲームとAIの相談相手。",
+  role: "株式会社GAIBAKO 代表 / SHIFT AI 講師 / AI羅深盤 主宰",
   lead:
-    "株式会社GAIBAKO代表。ゲームを作り、AIの使い方を教え、細密画を描き、小説を書いています。思いついたものは、ゲームでも道具でも動画でも、まず形にしてみるのが基本の姿勢です。",
+    "日立製作所のSEから、ゲーム制作の道へ。会社を立ち上げ、2日で10万DLのヒット作を出し、いまはAIの使い方を毎回100人を超える人に教えています。ゲーム、アプリ、サイト、動画、AI導入まで、企画から形にするところまで一人で見られます。",
   avatar: "assets/profile/gai-logo.webp",
   heroImage: "assets/profile/gaibako-studio.webp",
   message: {
     title: "ムダを楽しむ生き方",
     text: "いちばん大事にしている考え方です。AIは便利な道具だけれど、万能な神様ではない。振り回されて必死になるのではなく、寄り添って自分の活動に取り込める人を増やしたいと思っています。",
   },
+  contact: {
+    title: "お仕事のご相談",
+    text: "AI導入の相談、セミナーや研修の登壇、ゲームやアプリの開発、サイトや動画の制作など、まずは気軽に X の DM でご連絡ください。内容を伺って、進め方をご提案します。",
+    links: [
+      { label: "X で DM を送る", href: "https://x.com/kamibukuro18" },
+      { label: "AI羅深盤（AI活用の相談）", href: "https://ai-rashinban.com/" },
+      { label: "GAIBAKO", href: "https://gaibako.com/" },
+    ],
+  },
+
+  // お願いできること。proof はその仕事の実績（短く）。
+  services: [
+    { title: "AI導入の相談・顧問", text: "何にAIを使うか、そもそも使うべきかから一緒に考えます。中小企業向けのスポット相談と顧問に対応。", proof: "経営者向けAI検証コミュニティ「AI羅深盤」主宰" },
+    { title: "AIセミナー・研修・登壇", text: "初心者向けの基礎から、Claude Code・Cursor・動画生成AIの実践まで。デモを交えて、明日から使える形で伝えます。", proof: "SHIFT AI 講師 / 毎回100人超・満足度100% / MotionElements ウェビナー 235名" },
+    { title: "ゲーム開発", text: "スマホ・PC・ブラウザー向けのゲームを、企画から開発・公開まで一貫して制作します。", proof: "Crabhouse 2日で10万DL・App Store 1位 / フォートナイト向けゲーム / 『龍が如くOnline』の制作に参加" },
+    { title: "Webアプリ・ツール開発", text: "業務を楽にする小さなツールから、AIを組み込んだWebアプリ、デスクトップアプリまで。AIを使って速く作ります。", proof: "X Bookmark Search（AI検索）/ FlowSwitch / Steam Image Exporter" },
+    { title: "サイト制作", text: "写真と動きで世界観を伝えるブランドサイトを、スマホ対応込みで制作します。", proof: "月白庵 / ヨルノニワ / このサイト" },
+    { title: "動画・AI動画制作", text: "AI動画生成を使った映像や、漫画に動きをつけるコミックモーション動画を制作します。", proof: "AI動画生成サービス「ハチドリ」/ コミックモーション動画の案件" },
+    { title: "イラスト・細密画・3D", text: "ペンの細密画やトライバル、Blenderでの3Dモデル制作に対応します。", proof: "3Dモデル 103点 / 50 STORES PROJECT で店舗に展示" },
+  ],
+
+  // 選ばれる理由
+  strengths: [
+    { title: "大手SEの進め方", text: "日立製作所で学んだプロジェクトマネジメントで、要件整理からスケジュールまで崩さずに進めます。" },
+    { title: "ゲーム会社の作る力", text: "大型タイトルから自社ヒット作まで、遊んでもらえるものを最後まで作り切ってきました。" },
+    { title: "AIを毎日使う現場感", text: "新しいAIツールは自分で使い倒してから人に教えています。机上の話ではなく、実際に動く使い方を渡せます。" },
+  ],
 
   links: [
     { label: "X", href: "https://x.com/kamibukuro18" },
@@ -41,35 +69,6 @@ window.profileData = {
     { value: "235", unit: "名", label: "MotionElements ウェビナーの参加者" },
     { value: "25", unit: "本以上", label: "AI・開発の登壇とLT" },
     { value: "100万", unit: "PV超", label: "小説『ポケットモンスター闇』の累計" },
-  ],
-
-  now: [
-    {
-      label: "GAME",
-      title: "GAIBAKOでゲーム制作",
-      text: "スマホ・PC向けのゲームを、企画から開発まで自社で一貫して作っています。最近はブラウザーで遊べる小さなゲームやツールも増やしています。",
-      image: "assets/profile/game-dev.webp",
-      link: { label: "作品棚を見る", href: "index.html#works" },
-    },
-    {
-      label: "AI",
-      title: "AI講師・AI活用支援",
-      text: "SHIFT AI でセミナー講師を務め、経営者向けのAI検証コミュニティ「AI羅深盤」を主宰。中小企業のAI導入の相談や顧問もしています。",
-      image: "assets/profile/ai-work.webp",
-      link: { label: "AIの実績を見る", href: "#ai" },
-    },
-    {
-      label: "ART",
-      title: "細密画・トライバル",
-      text: "ペンで描き込む細密画とトライバルの作品を制作。お店に絵を飾ってもらう「50 STORES PROJECT」も進めています。",
-      image: "assets/profile/art-tribal.webp",
-      link: { label: "50 STORES PROJECT", href: "50-stores/" },
-    },
-    {
-      label: "NOVEL",
-      title: "小説『ポケットモンスター闇』",
-      text: "連載中の小説です。累計100万PVを超え、いまも更新を追ってくれる読者がいます。",
-    },
   ],
 
   career: [
@@ -193,17 +192,6 @@ window.profileData = {
 
   art: [
     { title: "細密画 / 台湾", text: "台湾の街並みを、ペンで描き込んだ細密画です。", image: "assets/profile/art-taiwan.webp" },
-  ],
-
-  skills: [
-    "ゲーム開発（Unity / Godot / Three.js）",
-    "AI活用セミナー・コンサル",
-    "Claude Code / Codex / Cursor での開発",
-    "Webアプリ・デスクトップアプリ（Tauri）",
-    "サイト制作",
-    "動画制作・AI動画",
-    "3Dモデル制作（Blender）",
-    "細密画・イラスト",
   ],
 
   media: ["ABEMA TV", "テレビ朝日", "日テレ news zero", "Yahoo!ニュース", "GIGAZINE", "ねとらぼ", "AUTOMATON", "bizSPA!フレッシュ", "SHIFT AI"],

@@ -3,88 +3,75 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Profile — GAI</title>
-  <meta name="description" content="GAIのプロフィール。株式会社GAIBAKO代表としてゲームを作り、SHIFT AIでAI講師をしながら、細密画と小説も手がけています。">
-  <link rel="stylesheet" href="profile.css?v=20261218-white">
+  <title>GAI — ゲームとAIの相談相手</title>
+  <meta name="description" content="株式会社GAIBAKO代表 GAI のプロフィール。AI導入の相談・セミナー登壇・ゲームやアプリ開発・サイトや動画制作をお受けしています。">
+  <link rel="stylesheet" href="profile.css?v=20261218-hire">
 </head>
 <body>
   <header class="p-header">
     <a class="p-brand" href="index.html">GAI<span>・</span></a>
     <nav aria-label="メインナビゲーション">
-      <a href="#about">About</a>
-      <a href="#ai">AI</a>
-      <a href="#works">Works</a>
-      <a href="#art">Art</a>
-      <a class="p-nav-back" href="index.html">作品棚へ ↗</a>
+      <a href="#services">お願いできること</a>
+      <a href="#record">実績</a>
+      <a href="#career">経歴</a>
+      <a class="p-nav-cta" href="#contact">相談する</a>
     </nav>
   </header>
 
   <main id="top">
-    <section class="p-hero" id="about">
+    <section class="p-hero">
       <div class="p-hero-text">
-        <div class="p-id"><img id="p-avatar" alt="GAIのロゴ" width="64" height="64"><p class="p-kicker">PROFILE</p></div>
-        <h1 id="p-name"></h1>
-        <p class="p-role" id="p-role"></p>
+        <div class="p-id"><img id="p-avatar" alt="GAIのロゴ" width="56" height="56"><div><p class="p-name" id="p-name"></p><p class="p-role" id="p-role"></p></div></div>
+        <h1 id="p-headline"></h1>
         <p class="p-lead" id="p-lead"></p>
-        <ul class="p-links" id="p-links"></ul>
+        <p class="p-hero-cta"><a href="#contact">お仕事を相談する →</a></p>
       </div>
       <figure class="p-hero-image"><img id="p-hero-image" alt="GAIBAKOのキービジュアル"></figure>
     </section>
 
     <ul class="p-stats" id="p-stats" aria-label="数字で見るGAI"></ul>
+    <p class="p-media"><span>MEDIA</span><b id="p-media"></b></p>
 
-    <section class="p-section">
-      <header class="p-head"><p class="p-kicker">NOW</p><h2>いまやっていること</h2></header>
-      <div class="p-now" id="p-now"></div>
+    <section class="p-section" id="services">
+      <header class="p-head"><p class="p-kicker">SERVICES</p><h2>お願いできること</h2></header>
+      <ol class="p-services" id="p-services"></ol>
     </section>
 
-    <blockquote class="p-message" id="p-message"></blockquote>
-
     <section class="p-section">
-      <header class="p-head"><p class="p-kicker">CAREER</p><h2>経歴</h2></header>
-      <ol class="p-career" id="p-career"></ol>
+      <header class="p-head"><p class="p-kicker">WHY GAI</p><h2>選ばれる理由</h2></header>
+      <ol class="p-strengths" id="p-strengths"></ol>
     </section>
 
-    <section class="p-section" id="ai">
-      <header class="p-head"><p class="p-kicker">AI WORK</p><h2>AIの登壇・セミナー</h2><a class="p-more" href="https://gaidao.notion.site/AI-08b61b9bc30b4c2fa7b5035a84ba38a4" target="_blank" rel="noreferrer">AI登壇アーカイブ ↗</a></header>
-      <div class="p-talks" id="p-talks"></div>
+    <section class="p-section" id="record">
+      <header class="p-head"><p class="p-kicker">AI TALKS</p><h2>AIの登壇・セミナー</h2></header>
+      <ol class="p-talks" id="p-talks"></ol>
       <h3 class="p-subhead">LT・発表資料</h3>
-      <div class="p-filter" role="group" aria-label="資料のテーマ">
-        <button type="button" class="is-active" data-topic="all">すべて</button>
-        <button type="button" data-topic="dev">AI開発</button>
-        <button type="button" data-topic="game">ゲーム開発</button>
-        <button type="button" data-topic="media">画像・動画</button>
-        <button type="button" data-topic="life">活用・考え方</button>
-      </div>
       <ul class="p-slides" id="p-slides"></ul>
     </section>
 
     <section class="p-section" id="works">
-      <header class="p-head"><p class="p-kicker">DEVELOPMENT</p><h2>開発実績</h2><a class="p-more" href="index.html#works">作品棚で見る →</a></header>
-      <div class="p-works" id="p-works"></div>
+      <header class="p-head"><p class="p-kicker">WORKS</p><h2>開発・制作実績</h2></header>
+      <ol class="p-works" id="p-works"></ol>
+    </section>
+
+    <section class="p-section" id="career">
+      <header class="p-head"><p class="p-kicker">CAREER</p><h2>経歴</h2></header>
+      <ol class="p-career" id="p-career"></ol>
     </section>
 
     <section class="p-section" id="art">
-      <header class="p-head"><p class="p-kicker">ART</p><h2>アート</h2><a class="p-more" href="50-stores/">50 STORES PROJECT →</a></header>
+      <header class="p-head"><p class="p-kicker">ART</p><h2>アート</h2></header>
       <div class="p-art" id="p-art"></div>
     </section>
 
-    <section class="p-section p-two">
-      <div>
-        <header class="p-head"><p class="p-kicker">SKILLS</p><h2>できること</h2></header>
-        <ul class="p-tags" id="p-skills"></ul>
-      </div>
-      <div>
-        <header class="p-head"><p class="p-kicker">MEDIA</p><h2>メディア掲載・登壇</h2></header>
-        <ul class="p-tags p-tags-plain" id="p-media"></ul>
-        <p class="p-note">主な記事は <a href="entry.html?type=games&amp;slug=crabhouse">Crabhouseの詳細ページ</a> にまとめています。</p>
-      </div>
-    </section>
+    <blockquote class="p-message" id="p-message"></blockquote>
+
+    <section class="p-contact" id="contact"></section>
   </main>
 
-  <footer class="p-footer"><span>GAI / gaisan</span><a href="#top">↑ TOP</a></footer>
+  <footer class="p-footer"><span>GAI / gaisan</span><a href="index.html">作品棚へ</a></footer>
 
-  <script src="profile-data.js?v=20261218-white"></script>
-  <script src="profile.js?v=20261218-white"></script>
+  <script src="profile-data.js?v=20261218-hire"></script>
+  <script src="profile.js?v=20261218-hire"></script>
 </body>
 </html>

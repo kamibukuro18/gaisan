@@ -75,7 +75,8 @@ python scripts/build-optimized-images.py
 
 プロフィールだけは白背景の独立デザインです（`profile.css`、サイト共通の `styles.css` は読み込みません）。中身はすべて `profile-data.js` にあり、`profile.js` が組み立てます。
 
-- 実績を足すときは `profile-data.js` の該当配列（`talks` 登壇、`slides` 発表資料、`works` 開発実績、`career` 経歴、`stats` 数字、`art` アートなど）に1件追加するだけです。書き方はファイル冒頭のコメントにあります。
+- 目的は「GAIを知らない人が見て、仕事を頼みたくなる」こと。冒頭のキャッチ、数字、お願いできること（`services`）、選ばれる理由（`strengths`）、実績、相談窓口（`contact`）の順に並べています。リンクやカード表示は極力使わず、文字と画像中心のシンプルな一覧にしています。
+- 実績を足すときは `profile-data.js` の該当配列（`talks` 登壇、`slides` 発表資料、`works` 開発実績、`services` お願いできること、`career` 経歴、`stats` 数字、`art` アートなど）に1件追加するだけです。書き方はファイル冒頭のコメントにあります。
 - 画像は `assets/profile/` に置きます（GAIBAKO公式サイトのキービジュアルなど）。作品画像は `assets/opt/720/` の WebP を指定します。
 
 ## 3Dモデルカタログの保守
