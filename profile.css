@@ -144,3 +144,9 @@ main,.p-header,.p-footer{width:min(1160px,calc(100% - 48px));margin:auto}
 .p-hero h1 span{display:block;white-space:nowrap}
 .p-works li.is-text{grid-template-columns:1fr}
 @media(max-width:640px){.p-hero h1 span{white-space:normal}}
+/* mobile overrides for the simple lists (must come after their base rules) */
+@media(max-width:640px){
+  .p-talks li,.p-slides li{grid-template-columns:1fr;gap:2px}
+  .p-works li{grid-template-columns:110px minmax(0,1fr);gap:14px}
+  .p-works li.is-text{grid-template-columns:1fr}
+}
