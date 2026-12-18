@@ -4,273 +4,87 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Profile — GAI</title>
-  <meta name="description" content="GAIのプロフィール。株式会社GAIBAKO代表としてゲームを作り、SHIFT AIでAI講師をしながら、小説も書いています。">
-  <link rel="stylesheet" href="styles.css?v=20261210-speed">
-  <link rel="stylesheet" href="profile.css?v=20261218-ai-talks">
+  <meta name="description" content="GAIのプロフィール。株式会社GAIBAKO代表としてゲームを作り、SHIFT AIでAI講師をしながら、細密画と小説も手がけています。">
+  <link rel="stylesheet" href="profile.css?v=20261218-white">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="index.html">GAI<span>・</span></a>
+  <header class="p-header">
+    <a class="p-brand" href="index.html">GAI<span>・</span></a>
     <nav aria-label="メインナビゲーション">
-      <a href="profile.html" aria-current="page">Profile</a>
-      <a href="index.html#works">Works</a>
-      <a href="models.html">3D Models</a>
-      <a href="50-stores/">50 Stores</a>
-      <a href="index.html#memo">Memo</a>
-      <a class="tiny-link" href="https://github.com/kamibukuro18" target="_blank" rel="noreferrer">GitHub ↗</a>
+      <a href="#about">About</a>
+      <a href="#ai">AI</a>
+      <a href="#works">Works</a>
+      <a href="#art">Art</a>
+      <a class="p-nav-back" href="index.html">作品棚へ ↗</a>
     </nav>
   </header>
 
-  <main class="profile-page" id="top">
-    <section class="profile-intro">
-      <div class="profile-intro-copy">
-        <p class="kicker">PROFILE</p>
-        <h1>GAI</h1>
-        <p class="profile-role">ゲーム制作 / AI講師 / 小説</p>
-        <p class="profile-lead">株式会社GAIBAKOの代表としてゲームを作りながら、SHIFT AIでAIの使い方を教えています。思いついたものは、ゲームでも道具でも動画でも、まず形にしてみるのが基本の姿勢です。</p>
-        <ul class="profile-links" aria-label="外部リンク">
-          <li><a href="https://x.com/kamibukuro18" target="_blank" rel="noreferrer">X ↗</a></li>
-          <li><a href="https://github.com/kamibukuro18" target="_blank" rel="noreferrer">GitHub ↗</a></li>
-          <li><a href="https://gaibako.com/about/" target="_blank" rel="noreferrer">GAIBAKO ↗</a></li>
-          <li><a href="https://www.facebook.com/kamibukuro18" target="_blank" rel="noreferrer">Facebook ↗</a></li>
-        </ul>
+  <main id="top">
+    <section class="p-hero" id="about">
+      <div class="p-hero-text">
+        <div class="p-id"><img id="p-avatar" alt="GAIのロゴ" width="64" height="64"><p class="p-kicker">PROFILE</p></div>
+        <h1 id="p-name"></h1>
+        <p class="p-role" id="p-role"></p>
+        <p class="p-lead" id="p-lead"></p>
+        <ul class="p-links" id="p-links"></ul>
       </div>
-      <dl class="profile-facts">
-        <div><dt>COMPANY</dt><dd>株式会社GAIBAKO 代表</dd></div>
-        <div><dt>TEACHING</dt><dd>SHIFT AI セミナー講師</dd></div>
-        <div><dt>COMMUNITY</dt><dd>AI羅深盤 主宰</dd></div>
-        <div><dt>TALKS</dt><dd>AI・開発の登壇とLT 20本以上</dd></div>
-        <div><dt>HIT</dt><dd>Crabhouse 2日で10万DL / App Store 1位</dd></div>
-        <div><dt>WRITING</dt><dd>小説 累計100万PV超</dd></div>
-      </dl>
+      <figure class="p-hero-image"><img id="p-hero-image" alt="GAIBAKOのキービジュアル"></figure>
     </section>
 
-    <section class="section">
-      <div class="section-head"><div><p class="kicker">NOW</p><h2>いまやっていること</h2></div></div>
-      <div class="profile-now">
-        <article class="profile-card">
-          <span class="profile-card-label">GAME</span>
-          <h3>GAIBAKOでゲーム制作</h3>
-          <p>ゲーム制作会社GAIBAKOを運営し、スマホ・PC向けのゲームを企画から開発まで一貫して作っています。最近はブラウザーで遊べる小さなゲームやツールも増やしています。</p>
-          <a class="text-link" href="index.html#works">作品棚を見る →</a>
-        </article>
-        <article class="profile-card">
-          <span class="profile-card-label">AI</span>
-          <h3>SHIFT AIでAI講師</h3>
-          <p>日本最大級のAIコミュニティ「SHIFT AI」でセミナー講師をしています。AIを実際の仕事や制作にどう組み込むかを、デモを交えて伝えています。</p>
-        </article>
-        <article class="profile-card">
-          <span class="profile-card-label">NOVEL</span>
-          <h3>小説『ポケットモンスター闇』</h3>
-          <p>連載中の小説です。累計100万PVを超え、いまも300人ほどの読者が更新を追ってくれています。更新ペースはまちまちです。</p>
-        </article>
+    <ul class="p-stats" id="p-stats" aria-label="数字で見るGAI"></ul>
+
+    <section class="p-section">
+      <header class="p-head"><p class="p-kicker">NOW</p><h2>いまやっていること</h2></header>
+      <div class="p-now" id="p-now"></div>
+    </section>
+
+    <blockquote class="p-message" id="p-message"></blockquote>
+
+    <section class="p-section">
+      <header class="p-head"><p class="p-kicker">CAREER</p><h2>経歴</h2></header>
+      <ol class="p-career" id="p-career"></ol>
+    </section>
+
+    <section class="p-section" id="ai">
+      <header class="p-head"><p class="p-kicker">AI WORK</p><h2>AIの登壇・セミナー</h2><a class="p-more" href="https://gaidao.notion.site/AI-08b61b9bc30b4c2fa7b5035a84ba38a4" target="_blank" rel="noreferrer">AI登壇アーカイブ ↗</a></header>
+      <div class="p-talks" id="p-talks"></div>
+      <h3 class="p-subhead">LT・発表資料</h3>
+      <div class="p-filter" role="group" aria-label="資料のテーマ">
+        <button type="button" class="is-active" data-topic="all">すべて</button>
+        <button type="button" data-topic="dev">AI開発</button>
+        <button type="button" data-topic="game">ゲーム開発</button>
+        <button type="button" data-topic="media">画像・動画</button>
+        <button type="button" data-topic="life">活用・考え方</button>
       </div>
+      <ul class="p-slides" id="p-slides"></ul>
     </section>
 
-    <section class="section">
-      <div class="section-head"><div><p class="kicker">CAREER</p><h2>経歴</h2></div></div>
-      <ol class="profile-timeline">
-        <li><span>大学</span><div><h3>機械情報工学を学ぶ</h3><p>数学・情報・工業の教員免許を取得。小さいころからアニメとゲームに親しんできました。</p></div></li>
-        <li><span>SE</span><div><h3>日立製作所でシステムエンジニア</h3><p>金融系や交通系のシステムに関わり、プロジェクトマネジメントを学びました。</p></div></li>
-        <li><span>GAME</span><div><h3>ゲーム制作の道へ</h3><p>『龍が如くOnline』など、大型タイトルの制作に携わりました。</p></div></li>
-        <li><span>2020</span><div><h3>株式会社GAIBAKOを設立</h3><p>自社でスマホ・PC向けのゲームを開発。フォートナイト向けのゲーム制作も手がけています。</p></div></li>
-        <li><span>2021</span><div><h3>Crabhouseが話題に</h3><p>カニのおうちを眺めるだけのスマホゲームが、2日で10万DL、App Storeランキング1位に。テレビやニュースサイトでも取り上げられました。</p></div></li>
-        <li><span>2023</span><div><h3>AIに本格的に取り組む</h3><p>AI動画生成サービス「ハチドリ」を立ち上げ、SHIFT AIでのセミナー講師やウェビナー登壇も始めました。</p></div></li>
-        <li><span>NOW</span><div><h3>AI活用支援と、ものづくりを両方続ける</h3><p>AI羅深盤を主宰し、中小企業向けのAI活用支援を中心に活動中。並行して、ゲーム・アプリ・3Dモデル・動画・サイト制作の記録をこのサイトにまとめています。</p></div></li>
-      </ol>
+    <section class="p-section" id="works">
+      <header class="p-head"><p class="p-kicker">DEVELOPMENT</p><h2>開発実績</h2><a class="p-more" href="index.html#works">作品棚で見る →</a></header>
+      <div class="p-works" id="p-works"></div>
     </section>
 
+    <section class="p-section" id="art">
+      <header class="p-head"><p class="p-kicker">ART</p><h2>アート</h2><a class="p-more" href="50-stores/">50 STORES PROJECT →</a></header>
+      <div class="p-art" id="p-art"></div>
+    </section>
 
-    <section class="section" id="ai">
-      <div class="section-head"><div><p class="kicker">AI WORK</p><h2>AIの実績</h2></div><a class="text-link" href="https://gaibako.com/#ai" target="_blank" rel="noreferrer">GAIBAKOのAIページ ↗</a></div>
-
-      <ul class="ai-stats" aria-label="AI活動の要点">
-        <li><b>100<small>人超</small></b><span>SHIFT AI ウェビナーの毎回の参加者</span></li>
-        <li><b>20<small>本以上</small></b><span>AI・開発の登壇とLTの資料</span></li>
-        <li><b>2023</b><span>AI動画生成サービス「ハチドリ」を立ち上げ</span></li>
-        <li><b>主宰</b><span>経営者向けAI検証コミュニティ「AI羅深盤」</span></li>
-      </ul>
-
-      <h3 class="profile-subhead">活動の柱</h3>
-      <div class="ai-pillars">
-        <article class="profile-card">
-          <span class="profile-card-label">TEACH</span>
-          <h3>SHIFT AI 講師</h3>
-          <p>日本最大級のAIコミュニティ「SHIFT AI」で講師を担当。Claude Code や外部APIとの連携をテーマに、毎回100人を超える参加者とウェビナーを続けています。</p>
-        </article>
-        <article class="profile-card">
-          <span class="profile-card-label">CONSULT</span>
-          <h3>AI羅深盤 / AI活用支援</h3>
-          <p>GAIBAKOが運営する、経営者向けのAI検証コミュニティを主宰。中小企業にAI導入のスポット相談や顧問も行っています。</p>
-          <a class="text-link" href="https://ai-rashinban.com/" target="_blank" rel="noreferrer">AI羅深盤 ↗</a>
-        </article>
-        <article class="profile-card">
-          <span class="profile-card-label">BUILD</span>
-          <h3>AIでつくる</h3>
-          <p>AI動画生成サービス「ハチドリ」、Claude Opus と作った Web版 Crabhouse、AIの意味検索を使う X Bookmark Search など、AIを使った制作も続けています。</p>
-          <a class="text-link" href="#dev">開発実績を見る ↓</a>
-        </article>
+    <section class="p-section p-two">
+      <div>
+        <header class="p-head"><p class="p-kicker">SKILLS</p><h2>できること</h2></header>
+        <ul class="p-tags" id="p-skills"></ul>
       </div>
-
-      <h3 class="profile-subhead">主な登壇・セミナー</h3>
-      <div class="ai-talks">
-        <article class="ai-talk">
-          <div class="ai-talk-top"><span class="profile-card-label">VIDEO</span><time>2024.08</time></div>
-          <h4>AI × AfterEffects: 次世代動画制作セミナー</h4>
-          <p class="ai-talk-host">MotionElements 無料ウェビナー</p>
-          <div class="ai-talk-links"><a href="https://www.motionelements.com/webinars/ja/2024-08-gai" target="_blank" rel="noreferrer">告知 ↗</a><a href="https://gaidao.notion.site/AI-AfterEffects-07b8314a32a147808b845da9bdb3d1ad" target="_blank" rel="noreferrer">概要 ↗</a></div>
-        </article>
-        <article class="ai-talk">
-          <div class="ai-talk-top"><span class="profile-card-label">VIDEO</span><time>2024.02.27</time></div>
-          <h4>これが本当に使いやすい動画生成AIツール</h4>
-          <div class="ai-talk-links"><a href="https://gaidao.notion.site/AI-6-2024-2-27-8a1075abfa5b45b39da19050f6dea520" target="_blank" rel="noreferrer">概要 ↗</a><a href="https://www.docswell.com/s/kamibukuro18/Z8WD3E-20240227lt" target="_blank" rel="noreferrer">資料 ↗</a></div>
-        </article>
-        <article class="ai-talk">
-          <div class="ai-talk-top"><span class="profile-card-label">BASICS</span><time>2024.06.20</time></div>
-          <h4>AIを知ろう</h4>
-          <p class="ai-talk-host">転ばぬ先の杖コミュニティ セミナー</p>
-          <div class="ai-talk-links"><a href="https://gaidao.notion.site/AI-a864312744da40678f8b4503a6ba6c66" target="_blank" rel="noreferrer">概要 ↗</a><a href="https://www.docswell.com/s/kamibukuro18/ZQXQPW-20240620" target="_blank" rel="noreferrer">資料 ↗</a></div>
-        </article>
-        <article class="ai-talk">
-          <div class="ai-talk-top"><span class="profile-card-label">GAME DEV</span><time></time></div>
-          <h4>ゲーム開発にAIを活用する方法</h4>
-          <div class="ai-talk-links"><a href="https://gaidao.notion.site/AI-6911916441484bc8957c38aa72ecba1f" target="_blank" rel="noreferrer">概要 ↗</a><a href="https://www.docswell.com/s/kamibukuro18/K44W18-2025-10-08-122822" target="_blank" rel="noreferrer">資料 ↗</a></div>
-        </article>
-        <article class="ai-talk">
-          <div class="ai-talk-top"><span class="profile-card-label">ART</span><time></time></div>
-          <h4>AIとアートの共存</h4>
-          <div class="ai-talk-links"><a href="https://gaidao.notion.site/AI-0895e5c50fa44530ae6fb2b76e57f429" target="_blank" rel="noreferrer">概要 ↗</a><a href="https://www.docswell.com/s/kamibukuro18/KJQYPJ-2025-10-08-122352" target="_blank" rel="noreferrer">資料 ↗</a></div>
-        </article>
-        <article class="ai-talk">
-          <div class="ai-talk-top"><span class="profile-card-label">BUSINESS</span><time></time></div>
-          <h4>【AI×副業の最前線】マネタイズ戦略セミナー</h4>
-          <div class="ai-talk-links"><a href="https://gaidao.notion.site/AI-02966faca7824defb8d05816ede04f97" target="_blank" rel="noreferrer">概要 ↗</a></div>
-        </article>
-        <article class="ai-talk">
-          <div class="ai-talk-top"><span class="profile-card-label">CLAUDE</span><time>2025.06.12</time></div>
-          <h4>あなたを支える 最強のAIパートナー作成</h4>
-          <p class="ai-talk-host">Claude Projects のワークショップ型セミナー</p>
-          <div class="ai-talk-links"><a href="https://www.docswell.com/s/kamibukuro18/537D7D-2025-09-30-125740" target="_blank" rel="noreferrer">資料 ↗</a></div>
-        </article>
-        <article class="ai-talk">
-          <div class="ai-talk-top"><span class="profile-card-label">ALL TALKS</span><time></time></div>
-          <h4>そのほかの登壇・取り組み</h4>
-          <p class="ai-talk-host">GAIBAKO の AI 実績一覧（Notion）</p>
-          <div class="ai-talk-links"><a href="https://gaidao.notion.site/AI-08b61b9bc30b4c2fa7b5035a84ba38a4" target="_blank" rel="noreferrer">一覧 ↗</a><a href="https://gaidao.notion.site/AI-37ede8eb1f5645d49e8644c72b11b8a6" target="_blank" rel="noreferrer">取り組み ↗</a></div>
-        </article>
+      <div>
+        <header class="p-head"><p class="p-kicker">MEDIA</p><h2>メディア掲載・登壇</h2></header>
+        <ul class="p-tags p-tags-plain" id="p-media"></ul>
+        <p class="p-note">主な記事は <a href="entry.html?type=games&amp;slug=crabhouse">Crabhouseの詳細ページ</a> にまとめています。</p>
       </div>
-
-      <h3 class="profile-subhead">LT・発表資料</h3>
-      <p class="profile-subnote">Docswell で公開している資料です。テーマで絞り込めます。日付は発表日がわかるものだけ載せています。</p>
-      <div class="filter-row ai-filter" role="group" aria-label="資料のテーマ">
-        <button class="filter active" type="button" data-topic="all">すべて</button>
-        <button class="filter" type="button" data-topic="dev">AI開発</button>
-        <button class="filter" type="button" data-topic="game">ゲーム開発</button>
-        <button class="filter" type="button" data-topic="media">画像・動画</button>
-        <button class="filter" type="button" data-topic="life">活用・考え方</button>
-      </div>
-      <ul class="profile-talks" id="talk-list">
-        <li data-topic="dev"><span>CODEX</span><a href="https://www.docswell.com/s/kamibukuro18/544WNG-2025-10-01-092424" target="_blank" rel="noreferrer">誰も使ってないCodexをせっかくだから使いまくってみた ↗</a><time>2025.09.09</time></li>
-        <li data-topic="dev"><span>GEMINI CLI</span><a href="https://www.docswell.com/s/kamibukuro18/5VMEWP-2025-10-08-130020" target="_blank" rel="noreferrer">Gemini CLI × Obsidianで知識管理を革新する ↗</a><time>2025.07.29</time></li>
-        <li data-topic="dev"><span>CURSOR</span><a href="https://www.docswell.com/s/kamibukuro18/KN926R-2025-10-08-125053" target="_blank" rel="noreferrer">Cursorでwebアプリを開発する方法 ↗</a><time></time></li>
-        <li data-topic="dev"><span>ENGINEER</span><a href="https://www.docswell.com/s/kamibukuro18/5EY7D6-2025-10-08-124231" target="_blank" rel="noreferrer">AIを活用する新時代エンジニアの生き方 ↗</a><time></time></li>
-        <li data-topic="game"><span>UNITY</span><a href="https://www.docswell.com/s/kamibukuro18/ZPGQ48-2025-09-15-134222" target="_blank" rel="noreferrer">結局UnityはGitHub Copilotで超速コーディングするのが一番良い ↗</a><time>2025.09.14</time></li>
-        <li data-topic="game"><span>UNITY MCP</span><a href="https://www.docswell.com/s/kamibukuro18/56EDPV-2025-10-08-125400" target="_blank" rel="noreferrer">UnityMCPはゲーム制作を変えるのか ↗</a><time></time></li>
-        <li data-topic="game"><span>GAME DEV</span><a href="https://www.docswell.com/s/kamibukuro18/K44W18-2025-10-08-122822" target="_blank" rel="noreferrer">AI×ゲーム開発活用 ↗</a><time></time></li>
-        <li data-topic="media"><span>IMAGE</span><a href="https://www.docswell.com/s/kamibukuro18/Z9MDPM-2025-10-08-130601" target="_blank" rel="noreferrer">LT: いまさらMidjourney ↗</a><time>2025.08.28</time></li>
-        <li data-topic="media"><span>IMAGE</span><a href="https://www.docswell.com/s/kamibukuro18/ZPG391-2025-09-27-112750" target="_blank" rel="noreferrer">nanobanana活用事例 ↗</a><time></time></li>
-        <li data-topic="media"><span>VIDEO</span><a href="https://www.docswell.com/s/kamibukuro18/5YV64N-2025-10-08-124556" target="_blank" rel="noreferrer">AI動画作成の現状 ↗</a><time></time></li>
-        <li data-topic="media"><span>VIDEO</span><a href="https://www.docswell.com/s/kamibukuro18/574D82-2025-10-08-121958" target="_blank" rel="noreferrer">Adobe Premiereの新機能がやばい話 ↗</a><time></time></li>
-        <li data-topic="media"><span>VIDEO</span><a href="https://www.docswell.com/s/kamibukuro18/Z8WD3E-20240227lt" target="_blank" rel="noreferrer">LT: これが本当に使いやすい動画生成AIツール ↗</a><time>2024.02.27</time></li>
-        <li data-topic="media"><span>ART</span><a href="https://www.docswell.com/s/kamibukuro18/KJQYPJ-2025-10-08-122352" target="_blank" rel="noreferrer">AIとアートの共存 ↗</a><time></time></li>
-        <li data-topic="life"><span>CLAUDE</span><a href="https://www.docswell.com/s/kamibukuro18/537D7D-2025-09-30-125740" target="_blank" rel="noreferrer">あなたを支える 最強のAIパートナー作成 ↗</a><time>2025.06.12</time></li>
-        <li data-topic="life"><span>AI PARTNER</span><a href="https://www.docswell.com/s/kamibukuro18/Z8WDWQ-2025-09-30-125554" target="_blank" rel="noreferrer">AIを使って毎日使うパートナーを作って生活と仕事を改善する ↗</a><time></time></li>
-        <li data-topic="life"><span>THINKING</span><a href="https://www.docswell.com/s/kamibukuro18/5LV6Y3-2025-10-08-130752" target="_blank" rel="noreferrer">AIを使ってたら決断が鈍る ↗</a><time>2025.09.10</time></li>
-        <li data-topic="life"><span>LIFE</span><a href="https://www.docswell.com/s/kamibukuro18/KM6RQE-2025-10-01-110442" target="_blank" rel="noreferrer">AIを使ってダイエットしました。 ↗</a><time>2025.08.29</time></li>
-        <li data-topic="life"><span>BASICS</span><a href="https://www.docswell.com/s/kamibukuro18/KG247Q-2025-10-08-130352" target="_blank" rel="noreferrer">AI用語解説 ↗</a><time>2025.08.13</time></li>
-        <li data-topic="life"><span>BASICS</span><a href="https://www.docswell.com/s/kamibukuro18/ZQXQPW-20240620" target="_blank" rel="noreferrer">AIを知ろう。セミナー資料 ↗</a><time>2024.06.20</time></li>
-      </ul>
-      <a class="text-link profile-more" href="https://www.docswell.com/user/kamibukuro18" target="_blank" rel="noreferrer">Docswell の資料一覧 ↗</a>
-    </section>
-
-    <section class="section" id="dev">
-      <div class="section-head"><div><p class="kicker">DEVELOPMENT</p><h2>開発実績</h2></div><a class="text-link" href="index.html#works">作品棚で見る →</a></div>
-      <ul class="profile-devlist">
-        <li><time>2026.12</time><div><a href="entry.html?type=projects&amp;slug=x-bookmark-search">X Bookmark Search</a><p>Xのブックマークを保存し、キーワードとAIの意味検索で探せる個人用Webアプリ。</p></div><span>Python / OpenAI / AI検索</span></li>
-        <li><time>2026.10</time><div><a href="entry.html?type=games&amp;slug=star-finch">STAR FINCH</a><p>全4面の縦スクロール弾幕STG。ブラウザーでそのまま遊べる。224の自動テストを用意。</p></div><span>Godot 4 / Web</span></li>
-        <li><time>2026.10</time><div><a href="entry.html?type=games&amp;slug=neon-ikebukuro-run">IKEBUKURO RUN</a><p>池袋のネオン街を走る3Dランゲーム。PCとスマートフォンの両方で遊べる。</p></div><span>Three.js / Blender</span></li>
-        <li><time>2026.10</time><div><a href="entry.html?type=games&amp;slug=shisha-spin">SHISHA SPIN</a><p>55種類のフレーバーから今日の3種をスロットで選ぶ、ログイン不要のWebアプリ。</p></div><span>Web / Mobile</span></li>
-        <li><time>2026.10</time><div><a href="entry.html?type=projects&amp;slug=residual-signal-lab">RESIDUAL SIGNAL</a><p>AI制作の観察・組み替え・解放を、Canvasとタイポグラフィで体験する実験作品。</p></div><span>AI / Canvas</span></li>
-        <li><time>2026.10</time><div><a href="models.html">3Dモデル 103点</a><p>日常の道具から建物まで、制作・保存済みの3Dモデルを検索できるカタログ。別にBOOTHで販売している3D作品もあります。</p></div><span>Blender / GLB</span></li>
-        <li><time>2026.10</time><div><a href="entry.html?type=projects&amp;slug=tsukishiro-an">月白庵 / ヨルノニワ</a><p>架空の旅館と夜間植物園を題材にした、動きのあるブランドサイトのサンプル。</p></div><span>HTML / CSS / JS</span></li>
-        <li><time>2026.09</time><div><a href="entry.html?type=aiGames&amp;slug=crabhouse-opus">Crabhouse Opus</a><p>Claude Opus と一緒に作った、ブラウザーで遊べる Web版 Crabhouse。</p></div><span>Claude / Web</span></li>
-        <li><time>2026.04</time><div><a href="entry.html?type=projects&amp;slug=flow-switch">FlowSwitch</a><p>URL・アプリ・ファイル・コマンドを作業モード単位でまとめて起動するデスクトップアプリ。</p></div><span>Tauri / Gumroad</span></li>
-        <li><time>2026.04</time><div><a href="entry.html?type=projects&amp;slug=steam-image-exporter">Steam Image Exporter</a><p>1枚のキーアートから Steam ストア用の画像セットをまとめて書き出すデスクトップアプリ。</p></div><span>TypeScript / Gumroad</span></li>
-        <li><time>2021.02</time><div><a href="entry.html?type=games&amp;slug=crabhouse">Crabhouse</a><p>2日で10万DL、App Storeランキング1位。テレビやニュースサイトでも紹介されたスマホゲーム。</p></div><span>iOS / Android</span></li>
-        <li><time>GAIBAKO</time><div><span class="profile-devname">GAIBAKOのゲーム</span><p>ふっかつのじゅもん、ゴリラアツメ、SOINSU、私の肝臓ちゃん、ポテトを食べたいだけなんだよ、ファラオボーリング、ONLY MUSCLE、Ferret Dance、fLEAP、GRASP ALL、unGret など。</p></div><span>Mobile / PC</span></li>
-        <li><time>GAIBAKO</time><div><span class="profile-devname">フォートナイト向けゲーム</span><p>GAIBAKOとして、フォートナイト向けのゲーム開発を手がけています。</p></div><span>Fortnite</span></li>
-        <li><time>CAREER</time><div><span class="profile-devname">『龍が如くOnline』ほか</span><p>ゲーム会社在籍時に、大型タイトルの制作に携わりました。</p></div><span>Mobile / PC</span></li>
-        <li><time>CAREER</time><div><span class="profile-devname">日立製作所 SE</span><p>金融系・交通系などのシステム開発とプロジェクトマネジメント。</p></div><span>SE / PM</span></li>
-      </ul>
-    </section>
-
-    <section class="section">
-      <div class="section-head"><div><p class="kicker">SELECTED WORKS</p><h2>代表作</h2></div><a class="text-link" href="index.html#works">すべての作品 →</a></div>
-      <div class="profile-works">
-        <a class="profile-work" href="entry.html?type=games&amp;slug=crabhouse">
-          <img src="assets/opt/720/games/crabhouse-thumbnail.webp" alt="" loading="lazy" decoding="async">
-          <span class="profile-card-label">GAME / 2021</span>
-          <h3>Crabhouse</h3>
-          <p>カニが増えて、ときどきしゃべるだけの観賞ゲーム。2日で10万DLの代表作。</p>
-        </a>
-        <a class="profile-work" href="entry.html?type=games&amp;slug=neon-ikebukuro-run">
-          <img src="assets/opt/720/games/ikebukuro-run-thumb-1280x720-20261022.webp" alt="" loading="lazy" decoding="async">
-          <span class="profile-card-label">GAME / 2026</span>
-          <h3>IKEBUKURO RUN</h3>
-          <p>架空の池袋北口風の商店街を、客引きの吹き出しをかわしながら駆け抜けるブラウザーゲーム。</p>
-        </a>
-        <a class="profile-work" href="models.html">
-          <span class="profile-work-mark" aria-hidden="true">103</span>
-          <span class="profile-card-label">3D MODELS</span>
-          <h3>3Dモデル 103点</h3>
-          <p>制作・保存済みの3Dモデルを、名前やタグで検索できるカタログにまとめています。</p>
-        </a>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="section-head"><div><p class="kicker">SKILLS</p><h2>できること</h2></div></div>
-      <ul class="profile-skills">
-        <li>ゲーム開発</li>
-        <li>AI活用セミナー・コンサル</li>
-        <li>Claude Code / Codex / Cursor での開発</li>
-        <li>Unity / Godot / Three.js</li>
-        <li>デスクトップアプリ（Tauri）</li>
-        <li>Webアプリ・ツール制作</li>
-        <li>サイト制作</li>
-        <li>動画制作</li>
-        <li>3Dモデル制作</li>
-        <li>イラスト制作</li>
-      </ul>
-    </section>
-
-    <section class="section profile-last">
-      <div class="section-head"><div><p class="kicker">MEDIA</p><h2>メディア掲載</h2></div></div>
-      <p class="profile-media">ABEMA TV、テレビ朝日、日テレ news zero、Yahoo!ニュース、GIGAZINE、ねとらぼ、AUTOMATON、bizSPA!フレッシュ など。主な記事は <a class="text-link" href="entry.html?type=games&amp;slug=crabhouse">Crabhouseの詳細ページ</a> にまとめています。</p>
     </section>
   </main>
 
-  <footer><span>GAI / gaisan</span><span>© 2026</span></footer>
-  <script>
-    (() => {
-      const buttons = [...document.querySelectorAll('.ai-filter .filter')];
-      const items = [...document.querySelectorAll('#talk-list li')];
-      buttons.forEach(button => button.addEventListener('click', () => {
-        const topic = button.dataset.topic;
-        buttons.forEach(b => { const on = b === button; b.classList.toggle('active', on); b.setAttribute('aria-pressed', String(on)); });
-        items.forEach(item => { item.hidden = topic !== 'all' && item.dataset.topic !== topic; });
-      }));
-    })();
-  </script>
+  <footer class="p-footer"><span>GAI / gaisan</span><a href="#top">↑ TOP</a></footer>
+
+  <script src="profile-data.js?v=20261218-white"></script>
+  <script src="profile.js?v=20261218-white"></script>
 </body>
 </html>
