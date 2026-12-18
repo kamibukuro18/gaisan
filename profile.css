@@ -1,0 +1,35 @@
+/* Profile page (profile.html). Uses the tokens from styles.css. */
+.profile-page{padding-bottom:40px}
+.profile-intro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px;align-items:end;padding:72px 0 56px;border-bottom:1px solid var(--line)}
+.profile-intro h1{font-size:clamp(2.6rem,6vw,4.4rem);margin:12px 0 6px;letter-spacing:-.04em}
+.profile-role{margin:0 0 22px;font:500 .8rem ui-monospace,"DM Mono",monospace;letter-spacing:.12em;color:var(--accent)}
+.profile-lead{margin:0;color:var(--muted);max-width:36em}
+.profile-links{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:26px 0 0}
+.profile-links a{display:inline-block;font:500 .74rem ui-monospace,"DM Mono",monospace;padding:7px 13px;border:1px solid var(--line);border-radius:99px;color:var(--text)}
+.profile-links a:hover,.profile-links a:focus-visible{border-color:var(--accent);color:var(--accent)}
+.profile-facts{margin:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.profile-facts div{padding:13px 0;border-bottom:1px solid var(--line)}
+.profile-facts dt{font:500 .64rem ui-monospace,"DM Mono",monospace;letter-spacing:.14em;color:var(--muted)}
+.profile-facts dd{margin:4px 0 0;font-size:.92rem}
+.profile-now,.profile-works{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.profile-card,.profile-work{background:var(--panel);border:1px solid var(--line);padding:20px;min-width:0}
+.profile-card-label{font:500 .64rem ui-monospace,"DM Mono",monospace;letter-spacing:.14em;color:var(--accent)}
+.profile-card h3,.profile-work h3{margin:10px 0 6px;font-size:1.15rem;letter-spacing:-.03em}
+.profile-card p,.profile-work p{margin:0 0 12px;color:var(--muted);font-size:.86rem}
+.profile-work{display:block;padding:0 0 18px}
+.profile-work:hover,.profile-work:focus-visible{border-color:var(--accent)}
+.profile-work img,.profile-work-mark{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:16px;background:#527d70}
+.profile-work-mark{display:grid;place-items:center;font:400 4.6rem ui-monospace,"DM Mono",monospace;color:#d5ffdf}
+.profile-work .profile-card-label,.profile-work h3,.profile-work p{margin-left:18px;margin-right:18px}
+.profile-timeline{list-style:none;margin:0;padding:0}
+.profile-timeline li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.profile-timeline li>span{font:500 .72rem ui-monospace,"DM Mono",monospace;letter-spacing:.12em;color:var(--accent);padding-top:4px}
+.profile-timeline h3{margin:0 0 4px;font-size:1.02rem}
+.profile-timeline p{margin:0;color:var(--muted);font-size:.86rem}
+.profile-skills{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0}
+.profile-skills li{padding:9px 15px;border:1px solid var(--line);border-radius:99px;font-size:.84rem}
+.profile-media{margin:0;color:var(--muted);max-width:46em}
+.profile-last{padding-bottom:90px}
+nav a[aria-current="page"]{color:var(--accent)}
+@media(max-width:980px){.profile-now,.profile-works{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.profile-intro{grid-template-columns:1fr;gap:28px;padding:42px 0 36px}.profile-now,.profile-works{grid-template-columns:1fr}.profile-timeline li{grid-template-columns:1fr;gap:4px}}
