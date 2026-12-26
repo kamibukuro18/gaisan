@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#f1ede1"/>
+  <path d="M68 77H892M68 462H892" stroke="#211f1a" stroke-width="2"/>
+  <text x="68" y="58" font-family="monospace" font-size="22" letter-spacing="4" fill="#211f1a">A QUEUE WITH NO REWARD</text>
+  <text x="68" y="207" font-family="Georgia,serif" font-size="91" font-weight="bold" fill="#211f1a">WAIT FOR</text>
+  <text x="68" y="304" font-family="Georgia,serif" font-size="91" font-weight="bold" fill="#211f1a">NOTHING.</text>
+  <g color="#211f1a" fill="currentColor" stroke="currentColor" stroke-linecap="round">
+    <circle cx="720" cy="303" r="16" stroke="none"/><path d="M720 332v61m-23-37 23-24 23 24m-23 37-17 36m17-36 17 36" fill="none" stroke-width="12"/>
+    <circle cx="823" cy="303" r="16" stroke="none"/><path d="M823 332v61m-23-37 23-24 23 24m-23 37-17 36m17-36 17 36" fill="none" stroke-width="12"/>
+  </g>
+  <text x="68" y="504" font-family="monospace" font-size="20" letter-spacing="3" fill="#211f1a">GAI / WEB ART / 2026</text>
+</svg>

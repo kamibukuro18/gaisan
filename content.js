@@ -337,6 +337,43 @@ window.siteContent = {
 
   projects: [
     {
+      slug: "wait-for-nothing",
+      category: "site",
+      meta: "Web Art / 参加型作品",
+      title: "WAIT FOR NOTHING.",
+      summary:
+        "一人なら、ただ待っているだけ。二人目が並んだ瞬間、そこに行列ができる。何も起きないと最初から分かっていても、人は並ぶのかを試す参加型のウェブ作品です。",
+      year: "2026.12",
+      status: "公開作品",
+      tags: ["Web Art", "参加型", "社会実験"],
+      href: "https://wait.gaibako.com/ja",
+      cover: "assets/projects/wait-for-nothing.svg",
+      page: {
+        eyebrow: "Web Art / 2026.12",
+        intro:
+          "何も起きないと分かっていても、人は行列に並ぶのか。景品も、順番が来た先に待つサービスもない。あるのは、誰かが自分の前や後ろに並んでいるということだけです。",
+        heroAlt: "クリーム色の背景に、二人の人影と「WAIT FOR NOTHING.」の文字を配した作品ビジュアル",
+        highlights: [
+          "二人目が並んだ瞬間、一人目は行列の先頭になる",
+          "参加をメールで確定すると、整理番号が発行される",
+          "参加登録をしなくても、行列の様子を見られる",
+        ],
+        sections: [
+          {
+            title: "行列そのものをつくる",
+            paragraphs: [
+              "何かを手に入れるためではなく、並ぶこと自体が目的の行列。ひとりで待つことと、見知らぬ誰かと並ぶことは、何が違うのか。その違いを、ウェブ上で見てみることにしました。",
+              "2026年12月24日公開。参加受付の締切は2027年1月1日午前0時（日本時間）。",
+            ],
+            links: [
+              { label: "作品を見る（日本語）", href: "https://wait.gaibako.com/ja" },
+              { label: "View the artwork (English)", href: "https://wait.gaibako.com/en" },
+            ],
+          },
+        ],
+      },
+    },
+    {
       slug: "risemara-death-gamer-comic-motion",
       category: "video",
       meta: "動画制作 / Comic Motion",
@@ -3044,6 +3081,12 @@ window.siteContent = {
   ],
 
   timeline: [
+    {
+      date: "2026.12.26",
+      title: "WAIT FOR NOTHING. を作品棚に掲載",
+      summary: "何も起きないと分かっていても、人は並ぶのか。参加型のウェブ作品を追加しました。",
+      href: "entry.html?type=projects&slug=wait-for-nothing",
+    },
     {
       date: "2026.12.09",
       title: "コミックモーション動画の案件を作品一覧に掲載",
